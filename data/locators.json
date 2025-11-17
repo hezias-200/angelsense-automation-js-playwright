@@ -1,0 +1,14 @@
+{
+  "email": "#shipping_email",
+  "first_name": "#shipping_first_name",
+  "last_name": "#shipping_last_name",
+  "address": "#shipping_address_1",
+  "city": "#shipping_city",
+  "postcode": "#shipping_postcode",
+  "phone": "#shipping_phone",
+  "cardDetails": {
+    "cardNumber": "input[name='cardnumber']",
+    "expDate": "input[name='exp-date']",
+    "cvc": "input[name='cvc']"
+  }
+}

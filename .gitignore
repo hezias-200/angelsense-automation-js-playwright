@@ -1,0 +1,38 @@
+
+# ============================================================
+# FILE 3: .gitignore (in root folder)
+# ============================================================
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Test results
+test-results/
+playwright-report/
+test-results.xml
+
+# Screenshots
+screenshots/
+*.png
+
+# Traces
+traces/
+*.zip
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
